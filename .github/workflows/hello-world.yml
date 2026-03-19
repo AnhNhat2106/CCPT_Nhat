@@ -1,0 +1,19 @@
+name: Hello Nhat
+
+on:
+  push: 
+    branches: [ "main" ]
+
+jobs:
+  thuc_hanh_doc_file:
+    rruns-on: ubuntu-latest
+
+    steps: 
+      - name: Bước 1 - Xin chao
+        run: echo "Hello Hutech!"
+
+      - name: Bước 2 - Tải code 
+        user: actions/checkout@v6.0.2
+
+      - name: Bước 3 - Đọc file
+        run: cat README.md
